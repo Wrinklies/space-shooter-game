@@ -1,0 +1,49 @@
+[gd_scene load_steps=3 format=3 uid="uid://04hn6165ncfv"]
+
+[ext_resource type="Texture2D" uid="uid://bhbfme5ls32jt" path="res://sprites/bg.png" id="1_l6cm7"]
+[ext_resource type="Script" uid="uid://mbeubnxqe0ef" path="res://scripts/game_manager.gd" id="2_ekxnf"]
+
+[node name="MainMenu" type="Node2D"]
+
+[node name="background" type="Sprite2D" parent="."]
+position = Vector2(1009, 509)
+scale = Vector2(2.142, 1.222)
+texture = ExtResource("1_l6cm7")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 24.500002
+anchor_right = 24.500002
+anchor_bottom = 27.057001
+offset_left = -371.00006
+offset_top = 619.0
+offset_right = 378.99994
+offset_bottom = -63.28003
+
+[node name="Button" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 50
+text = "Start"
+
+[node name="Button2" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 50
+text = "Settings"
+
+[node name="Button3" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 50
+text = "Quit"
+
+[node name="GameManager" type="Node" parent="."]
+script = ExtResource("2_ekxnf")
