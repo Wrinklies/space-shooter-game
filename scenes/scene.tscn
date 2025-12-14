@@ -1,3 +1,10 @@
-[gd_scene format=3 uid="uid://dy5hgto7ago0n"]
+[gd_scene load_steps=2 format=3 uid="uid://dy5hgto7ago0n"]
+
+[ext_resource type="Texture2D" uid="uid://bhbfme5ls32jt" path="res://sprites/bg.png" id="1_s6dok"]
 
 [node name="Node2D" type="Node2D"]
+
+[node name="background" type="Sprite2D" parent="."]
+position = Vector2(988, 552)
+scale = Vector2(1.97225, 1.1137594)
+texture = ExtResource("1_s6dok")
