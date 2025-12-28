@@ -27,19 +27,20 @@ offset_top = 619.0
 offset_right = 378.99994
 offset_bottom = -63.28003
 
-[node name="Button" type="Button" parent="Control/VBoxContainer"]
+[node name="start" type="Button" parent="Control/VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_font_sizes/font_size = 50
+action_mode = 0
 text = "Start"
 
-[node name="Button2" type="Button" parent="Control/VBoxContainer"]
+[node name="settings" type="Button" parent="Control/VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_font_sizes/font_size = 50
 text = "Settings"
 
-[node name="Button3" type="Button" parent="Control/VBoxContainer"]
+[node name="exit" type="Button" parent="Control/VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_font_sizes/font_size = 50
@@ -47,3 +48,5 @@ text = "Quit"
 
 [node name="GameManager" type="Node" parent="."]
 script = ExtResource("2_ekxnf")
+
+[connection signal="pressed" from="Control/VBoxContainer/start" to="GameManager" method="_on_start_pressed"]

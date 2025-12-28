@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="SpaceShooterGame"
-run/main_scene="uid://dy5hgto7ago0n"
+run/main_scene="uid://04hn6165ncfv"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameManager="*res://scripts/game_manager.gd"
 
 [display]
 
