@@ -11,3 +11,6 @@ polygon = PackedVector2Array(-45, 93, 46, 93, 67, 67, 120, 59, 121, 36, 63, 7, 6
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 texture = ExtResource("1_yqmju")
+
+[node name="barrel" type="Node2D" parent="."]
+position = Vector2(0, -94)
